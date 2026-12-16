@@ -1,3 +1,4 @@
+import PublicFooter from "../components/PublicFooter";
 import Navbar from "../components/Navbar";
 import ScrollReveal from "../components/ScrollReveal";
 import { Link } from "react-router-dom";
@@ -489,24 +490,7 @@ const About = () => {
       </ScrollReveal>
 
       {/* FOOTER */}
-      <footer className="bg-gray-950 text-gray-400 py-8">
-        <div className="max-w-7xl mx-auto px-6">
-          <div
-            className="flex flex-col md:flex-row
-                       items-center justify-between gap-4"
-          >
-            <div>
-              <p className="text-white font-bold text-lg">EPMS</p>
-
-              <p className="text-sm mt-1">Employee Profile Management System</p>
-            </div>
-
-            <p className="text-sm">
-              © {new Date().getFullYear()} EPMS. All rights reserved.
-            </p>
-          </div>
-        </div>
-      </footer>
+      <PublicFooter />
     </div>
   );
 };
